@@ -1,0 +1,17 @@
+[package]
+name = "demarca"
+version = "0.2.0"
+edition = "2021"
+authors = ["Marco Canini <marco@kaust.edu.sa>"]
+license = "Apache-2.0"
+repository = "https://github.com/demarca-lang/demarca"
+readme = "README.md"
+description = "Compiler, static contract checker, and exterior stub generator for the exterior boundary specification language"
+keywords = ["compiler", "specification", "verification", "systems", "boundaries"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+sha2 = "0.10"

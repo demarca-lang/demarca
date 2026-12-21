@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="demarca GitHub Social Preview">
+  <defs>
+    <linearGradient id="sp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1620"/>
+      <stop offset="60%" stop-color="#132230"/>
+      <stop offset="100%" stop-color="#1B2F40"/>
+    </linearGradient>
+    <linearGradient id="sp-badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#13212E"/>
+      <stop offset="100%" stop-color="#1D3345"/>
+    </linearGradient>
+    <linearGradient id="sp-rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#186878"/>
+      <stop offset="50%" stop-color="#2BB0C4"/>
+      <stop offset="100%" stop-color="#186878"/>
+    </linearGradient>
+    <linearGradient id="sp-flame-outer" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#F7C244"/>
+      <stop offset="55%" stop-color="#E58024"/>
+      <stop offset="100%" stop-color="#C84B31"/>
+    </linearGradient>
+    <linearGradient id="sp-flame-inner" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#FFF0B8"/>
+      <stop offset="100%" stop-color="#F6B93B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed dark slate background -->
+  <rect width="1280" height="640" fill="url(#sp-bg)"/>
+
+  <!-- Subtle architectural perimeter frame inside safe margins -->
+  <rect x="44" y="44" width="1192" height="552" rx="32" fill="none" stroke="#243C4F" stroke-width="2"/>
+
+  <!-- Subtle dual bedrock rails spanning bottom inside frame -->
+  <rect x="88" y="544" width="1104" height="6" rx="3" fill="url(#sp-rail)" opacity="0.65"/>
+  <rect x="160" y="560" width="960" height="4" rx="2" fill="#B87414" opacity="0.65"/>
+
+  <!-- Bedrock & Flame icon on left -->
+  <g transform="translate(106, 158) scale(1.22)">
+    <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#sp-badge)" stroke="#2D4C63" stroke-width="2.5"/>
+    <path d="M 76 52 L 50 52 C 44 52, 40 56, 40 62 L 40 166"
+          fill="none" stroke="#2BB0C4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 180 52 L 206 52 C 212 52, 216 56, 216 62 L 216 166"
+          fill="none" stroke="#2BB0C4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 128 54 L 168 118 L 152 164 L 104 164 L 88 118 Z" fill="url(#sp-flame-outer)"/>
+    <path d="M 88 118 L 114 96 L 104 164 L 78 148 Z" fill="#D45B32" opacity="0.92"/>
+    <path d="M 168 118 L 142 96 L 152 164 L 178 148 Z" fill="#E9912A" opacity="0.92"/>
+    <path d="M 128 92 L 146 130 L 128 160 L 110 130 Z" fill="url(#sp-flame-inner)"/>
+    <rect x="38" y="178" width="180" height="14" rx="7" fill="url(#sp-rail)"/>
+    <rect x="54" y="200" width="148" height="10" rx="5" fill="#B87414"/>
+  </g>
+
+  <!-- Title, subtitle, and key capabilities -->
+  <text x="466" y="252"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="94" font-weight="700" letter-spacing="-2.5" fill="#F5F9FC">de<tspan fill="#2BB0C4">marca</tspan></text>
+
+  <text x="470" y="314"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="30" font-weight="500" fill="#B4CADB">Exterior Boundary Specification Compiler</text>
+
+  <text x="470" y="358"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="22" font-weight="400" fill="#7D9BB0">Lock the perimeter. Let disposable interiors churn safely inside.</text>
+
+  <!-- Capability pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="600">
+    <rect x="470" y="396" width="178" height="40" rx="20" fill="#16303E" stroke="#2BB0C4" stroke-width="1.5"/>
+    <text x="559" y="422" text-anchor="middle" fill="#82E3F0">strict types</text>
+
+    <rect x="664" y="396" width="222" height="40" rx="20" fill="#16303E" stroke="#2BB0C4" stroke-width="1.5"/>
+    <text x="775" y="422" text-anchor="middle" fill="#82E3F0">compose + DPLL(T)</text>
+
+    <rect x="902" y="396" width="234" height="40" rx="20" fill="#2A2218" stroke="#D48B24" stroke-width="1.5"/>
+    <text x="1019" y="422" text-anchor="middle" fill="#F7C244">Rust / Go / Python</text>
+  </g>
+
+  <!-- Subtle org footer -->
+  <text x="470" y="492"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="18" fill="#6D889D">demarca-lang/demarca  ·  KAUST  ·  Apache-2.0</text>
+</svg>

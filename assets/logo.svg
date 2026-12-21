@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="demarca logo - Bedrock and Flame">
+  <defs>
+    <linearGradient id="bg-b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111C26"/>
+      <stop offset="100%" stop-color="#1A2C3B"/>
+    </linearGradient>
+    <linearGradient id="rail-b" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#186878"/>
+      <stop offset="50%" stop-color="#2BB0C4"/>
+      <stop offset="100%" stop-color="#186878"/>
+    </linearGradient>
+    <linearGradient id="flame-outer" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#F7C244"/>
+      <stop offset="55%" stop-color="#E58024"/>
+      <stop offset="100%" stop-color="#C84B31"/>
+    </linearGradient>
+    <linearGradient id="flame-inner" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#FFF0B8"/>
+      <stop offset="100%" stop-color="#F6B93B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- App badge -->
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#bg-b)" stroke="#2A4457" stroke-width="2"/>
+
+  <!-- Sealed upper/side exterior boundary brackets -->
+  <path d="M 76 52 L 50 52 C 44 52, 40 56, 40 62 L 40 166"
+        fill="none" stroke="#2BB0C4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 180 52 L 206 52 C 212 52, 216 56, 216 62 L 216 166"
+        fill="none" stroke="#2BB0C4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Geometric faceted flame (disposable churning interior) -->
+  <path d="M 128 54 L 168 118 L 152 164 L 104 164 L 88 118 Z"
+        fill="url(#flame-outer)"/>
+  <path d="M 88 118 L 114 96 L 104 164 L 78 148 Z"
+        fill="#D45B32" opacity="0.92"/>
+  <path d="M 168 118 L 142 96 L 152 164 L 178 148 Z"
+        fill="#E9912A" opacity="0.92"/>
+  <path d="M 128 92 L 146 130 L 128 160 L 110 130 Z"
+        fill="url(#flame-inner)"/>
+
+  <!-- Two unbroken exterior bedrock rails (B and safety floor) -->
+  <rect x="38" y="178" width="180" height="14" rx="7" fill="url(#rail-b)"/>
+  <rect x="54" y="200" width="148" height="10" rx="5" fill="#B87414"/>
+</svg>

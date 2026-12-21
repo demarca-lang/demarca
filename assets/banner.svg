@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220" role="img" aria-label="demarca — Exterior Boundary Specification Compiler">
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F1923"/>
+      <stop offset="100%" stop-color="#192B3A"/>
+    </linearGradient>
+    <linearGradient id="icon-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#142230"/>
+      <stop offset="100%" stop-color="#1D3142"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#186878"/>
+      <stop offset="50%" stop-color="#2BB0C4"/>
+      <stop offset="100%" stop-color="#186878"/>
+    </linearGradient>
+    <linearGradient id="flame-outer" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#F7C244"/>
+      <stop offset="55%" stop-color="#E58024"/>
+      <stop offset="100%" stop-color="#C84B31"/>
+    </linearGradient>
+    <linearGradient id="flame-inner" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#FFF0B8"/>
+      <stop offset="100%" stop-color="#F6B93B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="4" y="4" width="912" height="212" rx="22" fill="url(#card-bg)" stroke="#2A4457" stroke-width="2"/>
+
+  <!-- Subtle bottom bedrock accent stripe across card -->
+  <rect x="36" y="196" width="848" height="3" rx="1.5" fill="url(#rail)" opacity="0.45"/>
+
+  <!-- Bedrock & Flame mark scaled into left side -->
+  <g transform="translate(36, 26) scale(0.64)">
+    <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#icon-bg)" stroke="#2A4457" stroke-width="2.5"/>
+    <path d="M 76 52 L 50 52 C 44 52, 40 56, 40 62 L 40 166"
+          fill="none" stroke="#2BB0C4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 180 52 L 206 52 C 212 52, 216 56, 216 62 L 216 166"
+          fill="none" stroke="#2BB0C4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 128 54 L 168 118 L 152 164 L 104 164 L 88 118 Z" fill="url(#flame-outer)"/>
+    <path d="M 88 118 L 114 96 L 104 164 L 78 148 Z" fill="#D45B32" opacity="0.92"/>
+    <path d="M 168 118 L 142 96 L 152 164 L 178 148 Z" fill="#E9912A" opacity="0.92"/>
+    <path d="M 128 92 L 146 130 L 128 160 L 110 130 Z" fill="url(#flame-inner)"/>
+    <rect x="38" y="178" width="180" height="14" rx="7" fill="url(#rail)"/>
+    <rect x="54" y="200" width="148" height="10" rx="5" fill="#B87414"/>
+  </g>
+
+  <!-- Wordmark + tagline -->
+  <text x="234" y="96"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="56" font-weight="700" letter-spacing="-1.5" fill="#F4F8FB">de<tspan fill="#2BB0C4">marca</tspan></text>
+
+  <text x="236" y="132"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="19" font-weight="500" fill="#A9C0D1">Exterior Boundary Specification Compiler &amp; Static Contract Checker</text>
+
+  <!-- Crisp pill tags -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
+    <rect x="236" y="149" width="122" height="26" rx="13" fill="#173240" stroke="#2BB0C4" stroke-width="1"/>
+    <text x="297" y="166.5" text-anchor="middle" fill="#7CE0EE">strict types</text>
+
+    <rect x="370" y="149" width="152" height="26" rx="13" fill="#173240" stroke="#2BB0C4" stroke-width="1"/>
+    <text x="446" y="166.5" text-anchor="middle" fill="#7CE0EE">compose + DPLL(T)</text>
+
+    <rect x="534" y="149" width="168" height="26" rx="13" fill="#2A2319" stroke="#D48B24" stroke-width="1"/>
+    <text x="618" y="166.5" text-anchor="middle" fill="#F7C244">Rust / Go / Python</text>
+
+    <rect x="714" y="149" width="112" height="26" rx="13" fill="#1D2A36" stroke="#476278" stroke-width="1"/>
+    <text x="770" y="166.5" text-anchor="middle" fill="#C4D6E4">Apache-2.0</text>
+  </g>
+</svg>
