@@ -2,6 +2,15 @@
   <img src="assets/banner.svg" alt="demarca — Exterior Boundary Specification Compiler & Static Contract Checker" width="100%"/>
 </p>
 
+<p align="center">
+  <a href="https://github.com/demarca-lang/demarca/actions/workflows/ci.yml">
+    <img src="https://github.com/demarca-lang/demarca/actions/workflows/ci.yml/badge.svg" alt="CI"/>
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License: Apache-2.0"/>
+  </a>
+</p>
+
 Compiler, static contract checker, and typed exterior interface stub generator for the **exterior boundary specification language** introduced in *"Abstraction Is Dead. Long Live Abstraction."*
 
 ---
@@ -169,9 +178,13 @@ demarca --help
 
 ---
 
-## Running Tests
+## Testing & CI
+
+GitHub Actions ([.github/workflows/ci.yml](.github/workflows/ci.yml)) runs formatting, Clippy (`-D warnings`), tests (including live `rustc`, `go vet`/`go build`, and `py_compile` verification of emitted exterior stubs), and release builds on both `ubuntu-latest` and `macos-latest`:
 
 ```bash
+cargo fmt --all -- --check
+cargo clippy --all-targets -- -D warnings
 cargo test
 ```
 
